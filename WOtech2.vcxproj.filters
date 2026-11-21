@@ -87,6 +87,18 @@
     <Filter Include="Quelldateien\Graphic\Renderer">
       <UniqueIdentifier>{f0b5736b-d1ea-45d1-b616-6fced2fea3b7}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Headerdateien\Physic">
+      <UniqueIdentifier>{2b4180ea-41f6-4265-abef-ed8b10b62e96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Quelldateien\Physic">
+      <UniqueIdentifier>{c64eac92-b81a-49a1-976b-b4b2f27792f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headerdateien\Editor">
+      <UniqueIdentifier>{0ecfe957-f6f1-4e13-a288-a0b15c124d6e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Quelldateien\Editor">
+      <UniqueIdentifier>{96f73fd8-5fb2-4ac9-92b2-b5eb3520cb42}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="WO_pch.hpp">
@@ -142,9 +154,6 @@
     </ClInclude>
     <ClInclude Include="Include\WO_Scene.hpp">
       <Filter>Headerdateien\Game</Filter>
-    </ClInclude>
-    <ClInclude Include="Include\WO_EditorCommand.hpp">
-      <Filter>Headerdateien\Application</Filter>
     </ClInclude>
     <ClInclude Include="Include\WO_Utilities.hpp">
       <Filter>Headerdateien\Utilities</Filter>
@@ -205,16 +214,16 @@
       <Filter>Headerdateien\Utilities</Filter>
     </ClInclude>
     <ClInclude Include="Include\WO_Physics.hpp">
-      <Filter>Headerdateien</Filter>
+      <Filter>Headerdateien\Physic</Filter>
     </ClInclude>
     <ClInclude Include="Include\WO_Script.hpp">
-      <Filter>Headerdateien</Filter>
-    </ClInclude>
-    <ClInclude Include="Include\WO_RenderPipeline.hpp">
-      <Filter>Headerdateien</Filter>
+      <Filter>Headerdateien\Game</Filter>
     </ClInclude>
     <ClInclude Include="Include\WO_Gltf.hpp">
-      <Filter>Headerdateien</Filter>
+      <Filter>Headerdateien\Graphic\3D</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\WO_EditorCommand.hpp">
+      <Filter>Headerdateien\Editor</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -241,9 +250,6 @@
     </ClCompile>
     <ClCompile Include="Source\WO_Scene.cpp">
       <Filter>Quelldateien\Game</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\WO_EditorCommand.cpp">
-      <Filter>Quelldateien\Application</Filter>
     </ClCompile>
     <ClCompile Include="Source\WO_Network.cpp">
       <Filter>Quelldateien\Network</Filter>
@@ -351,16 +357,16 @@
       <Filter>Quelldateien\Graphic\3D</Filter>
     </ClCompile>
     <ClCompile Include="Source\WO_Physics.cpp">
-      <Filter>Quelldateien</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\WO_Script.cpp">
-      <Filter>Quelldateien</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\WO_RenderPipeline.cpp">
-      <Filter>Quelldateien</Filter>
+      <Filter>Quelldateien\Physic</Filter>
     </ClCompile>
     <ClCompile Include="Source\WO_Gltf.cpp">
-      <Filter>Quelldateien</Filter>
+      <Filter>Quelldateien\Graphic\3D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\WO_Script.cpp">
+      <Filter>Quelldateien\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\WO_EditorCommand.cpp">
+      <Filter>Quelldateien\Editor</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -376,9 +382,6 @@
     <None Include="Source\Shader\Shared\Structures.hlsli">
       <Filter>Shader\Shared</Filter>
     </None>
-    <None Include="$(_WindowsMLLocalNativePath)\onnxruntime.dll" />
-    <None Include="$(_WindowsMLLocalNativePath)\DirectML.dll" />
-    <None Include="$(_WindowsMLLocalNativePath)\Microsoft.Windows.AI.MachineLearning.dll" />
     <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>

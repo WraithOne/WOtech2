@@ -54,10 +54,8 @@
 #include "Include\WO_World.hpp"
 #include "Include\WO_Json.hpp"
 #include "Include\WO_Scene.hpp"
-#include "Include\WO_EditorCommand.hpp"
 #include "Include\WO_Physics.hpp"
 #include "Include\WO_Script.hpp"
-#include "Include\WO_RenderPipeline.hpp"
 #include "Include\WO_Gltf.hpp"
 
 // Network

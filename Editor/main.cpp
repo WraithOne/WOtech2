@@ -19,7 +19,7 @@
 
 #include "WO_pch.hpp"
 #include "WO_EditorCommand.hpp"
-#include "WO_RenderPipeline.hpp"
+//#include "WO_RenderPipeline.hpp"
 
 #include "imgui.h"
 #include "backends/imgui_impl_win32.h"

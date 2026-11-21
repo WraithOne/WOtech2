@@ -47,7 +47,7 @@ We're building a production-grade, simple and straight-forward 3D Game Engine fo
 - Server/Client must be supported
 
 ## Controls
-- Keyboard&Mouse / Controller / Touch must be supported
+- Keyboard&Mouse, Controller and Touch must be supported
 - Virtual Controller (WO_VirtualController.hpp/WO_VirtualController.cpp) for interoperability
 
 ## Audio
